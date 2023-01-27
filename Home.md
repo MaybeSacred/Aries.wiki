@@ -1,0 +1,126 @@
+# Welcome to the Aries wiki!
+
+## Design Goals
+To create a fun, engaging, deck-building game that expands on and polishes the art of deck-builders. A focus on tightness, strategic construction, and engaging but understandable tactics
+
+### Three different modes
+* Multiplayer mildly competitive
+* Two player direct attack
+* Cooperative/against an AI
+
+## Core concepts
+### Energy
+* Per turn resource, used to play cards
+* Real game – should be easy to add/subtract – a chip + slider showing total that is gained during a turn
+* Start with three
+### Credits 
+* Used to buy cards for your deck
+### Strength
+* Used to colonize planets and defeat mercenaries/monsters/relics
+* Some kind of enemy. Rogue faction, Blobs/monsters?
+* With shielding, Rogues could affect player planets
+* Cards that give more strength and shielding require more energy
+
+## Cards
+### Shields 
+* Affects planets, keeps them from being destroyed by enemies/trade row enemies
+* Shields could be played on planets, you can only attack planets if the shield is down
+* Potentially shields could require energy, but this seems hard to balance with other cards also requiring energy. Instead, leftover energy could be used to shield planets at the end of each turn. This implies shield cards would need to be stronger than that default
+* What about leftover shields? Players have a “home world”? This could be where honor tokens are stored, or has a finite health
+* Should always have a Draw 1 – Maaaybe stronger shields don't draw 1
+* Mirror shields – reflect some damage back
+* Attached to planets, must be knocked down before the planet can be destroyed
+
+Planets/Stars – Exist; have on-going effects (ie giving energy or other resources)
+	Planets stay around – there's a small finite supply of them, and players can only take/lose control of them
+	Players can conquer them to bring them to their side
+	Probably want planets to generally have low health 1-3, with shields making up the difference
+	
+	Black Hole Star - Cool
+	Have health that persists over turns – Can be a slider on each card as well
+	Homeworld – Good health: 10 or 15, if destroyed, that player loses
+	Using a planet resource requires energy typically
+	Sample – Centauri A – Pay 1 energy to gain 2 strength
+	Centauri B – Pay 1 energy to gain 2 currency or 1 strength
+
+Fleets – Like Ascension/every other deckbuilder. Discarded at the end of the turn
+	Cards that let you move shields between planets
+
+Factions
+Rogue Alliance
+	Humans – space marines obviously
+	Two other civilizations
+	Cards that give different options, decent at everything, moderate energy drain
+	Forest green
+
+Stellarion
+	focus on currency gain and shielding, moderate energy gain cards
+	Rare – planet healers
+	Tranquil, blue
+
+Imperium
+	focus on strength, low energy gain cards, high energy drain. Planet killers and shield piercers/destroyers
+	Gamma Ray Burst/Laser Focuser – Planetary annihilator, pierces shields, destroys planets. High energy cost. Game ender
+	Red, rust, desert themed - #aa2704, #521302, 
+	Good names here: https://en.wikipedia.org/wiki/Hindu_mythological_wars
+
+Bot Battalion
+	Silicon-based lifeforms (or so they believe)
+	Focus on drawing/combos
+	Yellow
+Room for one more?
+
+Additional Effect cards
+	Purple
+	Relics – common type, constructs from a past civilization. Give a range of resource rewards
+	Mercenaries – Typically a mix of strength and credits to defeat, give a range of rewards
+	Space Monsters – Exclusively strength to defeat. Gives clout and powerful rewards
+	
+
+Mechanics
+Political Clout (honor tokens) – reward from defeating monsters and cards have them
+7 cards in trade row
+1 + 3 X Player count Planets start
+
+Win conditions
+All Clout has be gained from the Clout pool
+OR any player controls 4 or more planets
+OR all but one player's homeworlds have been eliminated
+
+Card Abilities
+X Energy – Pay X Energy. Gain the effect listed X times. You may only do this once per card ability per turn
+Retain – If this card is not played, keep it in your hand at the end of this turn
+Scrap – Permanently remove a card in your deck from play
+Draw – Draw a card from your deck
+Transform – Replace this card with the referenced card
+Pierce – Hit through any shields
+Empower – Upon acquiring this card, you may scrap a card you have already played this turn
+X or Y – Choose to gain exactly one of the listed effects
+Ally – If you play or have played another card of the same faction, you may activate this ability
+Infinite Ally – straight from Star Realms. Bonuses for cards of the same faction
+Colonize – Take control of the planet and move it to your side. Immediately gain the current bonus clout (if any) and move the bonus clout marker to the right one space
+
+Damage – consistent icons
+
+Homeworld – provides 3 Energy
+	Abilities: one for now
+		Pay 2 energy. Gain one of the following: 1 Credit, 1 Strength, 1 Heal
+
+Starting deck
+	Currency + 1, 0 energy
+	Big Currency + 2, -1 energy
+	Strength + 1, -1 energy
+	Battery + 1 energy, retain
+	Shield + 1, -1 energy, Draw 1
+
+Ideas
+Should planets generally have both better effects and clout rewards at higher costs, or should these be inverted?
+Have scrap abilities also give clout
+
+Metrics and Feedback
+What could be added?
+Tweaked?
+Removed?
+Anything confusing or unclear?
+How much would you pay for this (include a negative amount to express how much you wouldn't want it)?
+Try to collect info about what cards are selected/ending decks
