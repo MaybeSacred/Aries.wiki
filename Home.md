@@ -20,6 +20,8 @@ To create a fun, engaging, deck-building game that expands on and polishes the a
 * Some kind of enemy. Rogue faction, Blobs/monsters?
 * With shielding, Rogues could affect player planets
 * Cards that give more strength and shielding require more energy
+### Reward
+* Reward points
 
 ## Cards
 ### Shields 
@@ -74,16 +76,16 @@ Additional Effect cards
 	Purple
 	Relics – common type, constructs from a past civilization. Give a range of resource rewards
 	Mercenaries – Typically a mix of strength and credits to defeat, give a range of rewards
-	Space Monsters – Exclusively strength to defeat. Gives clout and powerful rewards
+	Space Monsters – Exclusively strength to defeat. Gives honor and powerful rewards
 	
 
 Mechanics
-Political Clout (honor tokens) – reward from defeating monsters and cards have them
+Honor – reward from defeating monsters and cards have them
 7 cards in trade row
 1 + 3 X Player count Planets start
 
 Win conditions
-All Clout has be gained from the Clout pool
+All Honor has be gained from the honor pool
 OR any player controls 4 or more planets
 OR all but one player's homeworlds have been eliminated
 
@@ -98,7 +100,7 @@ Empower – Upon acquiring this card, you may scrap a card you have already play
 X or Y – Choose to gain exactly one of the listed effects
 Ally – If you play or have played another card of the same faction, you may activate this ability
 Infinite Ally – straight from Star Realms. Bonuses for cards of the same faction
-Colonize – Take control of the planet and move it to your side. Immediately gain the current bonus clout (if any) and move the bonus clout marker to the right one space
+Colonize – Take control of the planet and move it to your side. Immediately gain the current bonus honor (if any) and move the bonus honor marker to the right one space
 
 Damage – consistent icons
 
@@ -113,11 +115,11 @@ Starting deck
 	Battery + 1 energy, retain
 	Shield + 1, -1 energy, Draw 1
 
-Ideas
-Should planets generally have both better effects and clout rewards at higher costs, or should these be inverted?
-Have scrap abilities also give clout
+## Ideas
+Should planets generally have both better effects and honor rewards at higher costs, or should these be inverted?
+Have scrap abilities also give reward
 
-Metrics and Feedback
+## Metrics and Feedback
 What could be added?
 Tweaked?
 Removed?
