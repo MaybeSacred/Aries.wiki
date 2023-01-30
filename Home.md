@@ -110,21 +110,22 @@ Homeworld – provides 3 Energy
 		Pay 2 energy. Gain one of the following: 1 Credit, 1 Strength, 1 Heal
 
 Starting deck
-	Currency + 1, 0 energy
-	Big Currency + 2, -1 energy
-	Strength + 1, -1 energy
-	Battery + 1 energy, retain
-	Shield + 1, -1 energy, Draw 1
+* 6x Currency + 1, 0 energy
+* 1x Big Currency + 2, -1 energy
+* 1x Strength + 1
+* 1x Big Strength + 2, -1 energy
+* 1x Battery + 1 energy, retain
+* 1x Shield + 1, -1 energy, Draw 1
 
 ## Ideas
-Should planets generally have both better effects and honor rewards at higher costs, or should these be inverted?
-Have scrap abilities also give reward
-Visual signifier for which set a card came from
+1. Should planets generally have both better effects and honor rewards at higher costs, or should these be inverted?
+1. Have scrap abilities also give reward
+1. Visual signifier for which set a card came from
 
 ## Metrics and Feedback
-What could be added?
-Tweaked?
-Removed?
-Anything confusing or unclear?
-How much would you pay for this (include a negative amount to express how much you wouldn't want it)?
-Try to collect info about what cards are selected/ending decks
+1. What could be added?
+1. Tweaked?
+1. Removed?
+1. Anything confusing or unclear?
+1. How much would you pay for this (include a negative amount to express how much you wouldn't want it)?
+1. Try to collect info about what cards are selected/ending decks
