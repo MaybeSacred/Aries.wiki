@@ -33,7 +33,7 @@ To create a fun, engaging, deck-building game that expands on and polishes the a
 * Mirror shields – reflect some damage back
 * Attached to planets, must be knocked down before the planet can be destroyed
 
-Planets/Stars – Exist; have on-going effects (ie giving energy or other resources)
+### Planets – Exist; have on-going effects (ie giving energy or other resources)
 	Planets stay around – there's a small finite supply of them, and players can only take/lose control of them
 	Players can conquer them to bring them to their side
 	Probably want planets to generally have low health 1-3, with shields making up the difference
@@ -89,18 +89,19 @@ All Honor has be gained from the honor pool
 OR any player controls 4 or more planets
 OR all but one player's homeworlds have been eliminated
 
-Card Abilities
+### Card Abilities
 X Energy – Pay X Energy. Gain the effect listed X times. You may only do this once per card ability per turn
 Retain – If this card is not played, keep it in your hand at the end of this turn
-Scrap – Permanently remove a card in your deck from play
-Draw – Draw a card from your deck
-Transform – Replace this card with the referenced card
+Scrap – Permanently remove a card in your discard pile or hand from play
+Draw – Draw a card from the top of your deck
+Transform – Replace this card with the referenced card name from the Transform card stack
 Pierce – Hit through any shields
 Empower – Upon acquiring this card, you may scrap a card you have already played this turn
 X or Y – Choose to gain exactly one of the listed effects
 Ally – If you play or have played another card of the same faction, you may activate this ability
 Infinite Ally – straight from Star Realms. Bonuses for cards of the same faction
 Colonize – Take control of the planet and move it to your side. Immediately gain the current bonus honor (if any) and move the bonus honor marker to the right one space
+
 
 Damage – consistent icons
 
@@ -118,6 +119,7 @@ Starting deck
 ## Ideas
 Should planets generally have both better effects and honor rewards at higher costs, or should these be inverted?
 Have scrap abilities also give reward
+Visual signifier for which set a card came from
 
 ## Metrics and Feedback
 What could be added?
