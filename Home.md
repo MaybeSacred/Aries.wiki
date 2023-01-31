@@ -1,7 +1,7 @@
 # Welcome to the Aries wiki!
 
 ## Design Goals
-To create a fun, engaging, deck-building game that expands on and polishes the art of deck-builders. A focus on tightness, strategic construction, and engaging but understandable tactics
+To create a fun, engaging, deck-building game that expands on and polishes the art of deck-builders. A focus on tightness, strategic deck construction, and engaging but understandable tactics
 
 ### Three different modes
 * Multiplayer mildly competitive
@@ -24,6 +24,18 @@ To create a fun, engaging, deck-building game that expands on and polishes the a
 * Reward points
 
 ## Cards
+
+### Ships 
+* Like Ascension/every other deckbuilder. Discarded at the end of the turn
+- Primordia the One - other Bot cards should buff this one
+- Bot cards can buff specific other Bot cards, like Transformers
+### Fleets
+* Are played and remain in play across turns, until some effect forces them to be discarded
+#### Ideas
+* Destroy to gain an effect - this is likely too similar to 'Retain'
+* Abilities that are activated when played, and once each turn
+	
+
 ### Shields 
 * Affects planets, keeps them from being destroyed by enemies/trade row enemies
 * Shields could be played on planets, you can only attack planets if the shield is down
@@ -32,21 +44,23 @@ To create a fun, engaging, deck-building game that expands on and polishes the a
 * Should always have a Draw 1 – Maaaybe stronger shields don't draw 1
 * Mirror shields – reflect some damage back
 * Attached to planets, must be knocked down before the planet can be destroyed
+* Cards that let you move shields between planets
 
-### Planets – Exist; have on-going effects (ie giving energy or other resources)
-	Planets stay around – there's a small finite supply of them, and players can only take/lose control of them
-	Players can conquer them to bring them to their side
-	Probably want planets to generally have low health 1-3, with shields making up the difference
-	
-	Black Hole Star - Cool
-	Have health that persists over turns – Can be a slider on each card as well
-	Homeworld – Good health: 10 or 15, if destroyed, that player loses
-	Using a planet resource requires energy typically
-	Sample – Centauri A – Pay 1 energy to gain 2 strength
-	Centauri B – Pay 1 energy to gain 2 currency or 1 strength
+## Planets 
+* Have on-going effects (ie giving energy or other resources)
+* Planets stay around – there's a small finite supply of them, and players can only take/lose control of them
+* Players can conquer them to bring them to their side
+* Probably want planets to generally have low health 1-3, with shields making up the difference
+* Have health that persists over turns – Can be a slider on each card as well
+* Health is tracked when a planet is brought out. When the health hits zero anywhere, the clout bonus moves down one. Health must be moved to zero to return a planet to the center. Some monster effects can immediately colonize a planet that has had its health reduced in this manner (including in the center row)
+* Using a planet resource requires energy typically, or additional health to balance
 
-Fleets – Like Ascension/every other deckbuilder. Discarded at the end of the turn
-	Cards that let you move shields between planets
+### Ideas
+* Black Hole Star - Cool
+* Homeworld – Good health: 10 or 15, if destroyed, that player loses
+* Planet clusters
+* - Centauri A – Pay 1 energy to gain 2 strength. If Centauri B is colonized, gain 5 strength instead
+* - Centauri B – Pay 1 energy to gain 2 currency or 2 strength. If Centauri B is colonized, gain 3 Currency or 3 strength instead
 
 Factions
 Rogue Alliance
