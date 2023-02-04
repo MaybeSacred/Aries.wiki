@@ -135,6 +135,7 @@ Starting deck
 1. Should planets generally have both better effects and honor rewards at higher costs, or should these be inverted?
 1. Have scrap abilities also give reward
 1. Visual signifier for which set a card came from
+1. Cards that give primarily energy can have other effects, like allowing to retain another card etc.
 
 ## Metrics and Feedback
 1. What could be added?
