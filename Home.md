@@ -136,6 +136,7 @@ Starting deck
 1. Have scrap abilities also give reward
 1. Visual signifier for which set a card came from
 1. Cards that give primarily energy can have other effects, like allowing to retain another card etc.
+1. Mercenaries should be payable with credits OR strength
 
 ## Metrics and Feedback
 1. What could be added?
