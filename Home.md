@@ -114,6 +114,7 @@ Empower – Upon acquiring this card, you may scrap a card you have already play
 X or Y – Choose to gain exactly one of the listed effects
 Ally – If you play or have played another card of the same faction, you may activate this ability
 Infinite Ally – straight from Star Realms. Bonuses for cards of the same faction
+Attach - Shields can be placed on the left side, either under and exposing the left-hand side of the shield (to see bonuses) or fully exposed if there is enough space, of a planet that the player controls
 Colonize – Take control of the planet and move it to your side. Immediately gain the current bonus honor (if any). Do not change the current health of the planet
 When a planet's health reaches 0 - Decolonize
 Decolonize - Return the planet to the planet row. Reduce its bonus reward by one if possible and reset its health to the max for that planet
