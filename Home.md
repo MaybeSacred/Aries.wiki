@@ -52,8 +52,8 @@ To create a fun, engaging, deck-building game that expands on and polishes the a
 * Players can conquer them to bring them to their side
 * Probably want planets to generally have low health 1-3, with shields making up the difference
 * Have health that persists over turns – Can be a slider on each card as well
-* Health is tracked when a planet is brought out. When the health hits zero anywhere, the clout bonus moves down one. Health must be moved to zero to return a planet to the center. Some monster effects can immediately colonize a planet that has had its health reduced in this manner (including in the center row)
-* Using a planet resource requires energy typically, or additional health to balance
+* Health is tracked when a planet is brought out. When the health hits zero anywhere, the reward bonus moves down one. Health must be moved to zero to return a planet to the center. Some monster effects can immediately colonize a planet that has had its health reduced in this manner (including in the center row)
+* Using a planet resource requires energy typically, or they have additional health to balance
 
 ### Ideas
 * Black Hole Star - Cool
@@ -114,7 +114,9 @@ Empower – Upon acquiring this card, you may scrap a card you have already play
 X or Y – Choose to gain exactly one of the listed effects
 Ally – If you play or have played another card of the same faction, you may activate this ability
 Infinite Ally – straight from Star Realms. Bonuses for cards of the same faction
-Colonize – Take control of the planet and move it to your side. Immediately gain the current bonus honor (if any) and move the bonus honor marker to the right one space
+Colonize – Take control of the planet and move it to your side. Immediately gain the current bonus honor (if any). Do not change the current health of the planet
+When a planet's health reaches 0 - Decolonize
+Decolonize - Return the planet to the planet row. Reduce its bonus reward by one if possible and reset its health to the max for that planet
 
 
 Damage – consistent icons
